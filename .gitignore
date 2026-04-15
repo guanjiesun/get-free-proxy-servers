@@ -12,3 +12,6 @@ wheels/
 # IDEs
 .vscode/
 .idea/
+
+# output file
+available_urls.json
